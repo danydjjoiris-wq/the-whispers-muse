@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Whisper's Muse | Soulful Artifacts</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --charcoal: #121212;
+            --gunmetal: #2C2E2F;
+            --bronze: #A67C52;
+            --offwhite: #E0E0E0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--charcoal);
+            color: var(--offwhite);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Fixed Navigation */
+        nav {
+            position: fixed;
+            top: 0; width: 100%;
+            padding: 20px 50px;
+            display: flex; justify-content: center;
+            background: rgba(18, 18, 18, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--gunmetal);
+        }
+
+        nav a {
+            color: var(--offwhite);
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--bronze); }
+
+        /* Section 1: La Garde (The Soul) */
+        #soul {
+            height: 100vh;
+            display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(18,18,18,0.6), rgba(18,18,18,0.6)), url('hero.jpg');
+            background-size: cover; background-position: center;
+            padding: 20px;
+        }
+
+.logo-placeholder {
+    width: 240px;           /* Largeur imposante pour le standing */
+    height: auto;          /* Respecte ta forme ovale sans déformer */
+    margin-top: 20px;      /* Espace avec le haut de la page */
+    margin-bottom: 50px;   /* Espace avec le titre THE WHISPER'S MUSE */
+    filter: drop-shadow(0px 10px 20px rgba(0,0,0,0.7)); /* Effet relief profond */
+    display: block;        /* Pour bien centrer l'élément */
+    margin-left: auto;
+    margin-right: auto;
+    transition: transform 0.5s ease;
+}
+
+.logo-placeholder:hover {
+    transform: scale(1.05); /* Petit effet de vie au survol */
+}
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: transparent;
+            -webkit-text-stroke: 1px var(--bronze);
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+        }
+
+.bio {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.5rem; /* Un poil plus grand pour assumer le message */
+    max-width: 800px;
+    margin: 60px auto; /* On donne de l'air ! */
+    
+    color: #2C2E2F; /* Gun Metal pur */
+    -webkit-text-stroke: 0.8px rgba(255, 255, 255, 0.8); /* Un contour plus net, plus blanc */
+    
+    /* Ombre portée plus diffuse pour créer du contraste sur la photo */
+    text-shadow: 0px 0px 20px rgba(0,0,0,1), 0px 0px 10px rgba(0,0,0,0.8);
+    
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+
+        .cta-button {
+            padding: 15px 35px;
+            background: var(--gunmetal);
+            color: var(--bronze);
+            border: 1px solid var(--bronze);
+            text-decoration: none;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            transition: all 0.4s;
+        }
+
+        .cta-button:hover {
+            background: var(--bronze);
+            color: var(--charcoal);
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#soul">The Soul</a>
+        <a href="#inventory">The Inventory</a>
+        <a href="#log">The Log</a>
+    </nav>
+
+<section id="soul">
+    <img src="logo.png" alt="The Whisper's Muse Logo" class="logo-placeholder">
+
+    
+    <!-- Titre principal plus grand -->
+    <h1 style="font-size: 4.5rem; margin-bottom: 30px;">THE WHISPER'S MUSE</h1>
+
+    <!-- Signature manuscrite : on augmente la taille et on espace -->
+    <p style="font-family: 'Mr De Haviland', cursive; font-size: 3.5rem; color: var(--bronze); margin-bottom: 10px; text-shadow: 2px 2px 10px rgba(0,0,0,0.8);">
+        Restoring Soulful Artifacts
+    </p>
+    
+    <!-- Bio : On éclaircit un tout petit peu le Gun Metal pour la lisibilité et on espace les lettres -->
+    <p class="bio" style="color: #4A4D4E; font-weight: 700; font-size: 1.3rem; letter-spacing: 2px; max-width: 800px; margin-bottom: 60px; text-shadow: 1px 1px 5px rgba(0,0,0,0.9);">
+        "We do not repair; we awaken. Every artifact has a soul; I simply give it back its voice."
+    </p>
+
+    <!-- Bouton plus imposant -->
+    <a href="mailto:studio@thewhispersmuse.com" class="cta-button" style="padding: 20px 50px; font-size: 0.9rem;">Connect with the Atelier</a>
+</section>
+
+
+    <!-- Sections vides pour plus tard -->
+    <section id="inventory" style="height: 100vh; padding-top: 100px; text-align: center;">
+        <h2 style="font-family: 'Playfair Display'; color: var(--bronze);">The Inventory</h2>
+    </section>
+
+</body>
+</html>
